@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: log4cxx
-  version: "1.8.0"
+  version: "2.0.0"
 
 package:
   name: ${{ name }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: http://archive.apache.org/dist/logging/${{ name }}/${{ version }}/apache-${{ name }}-${{ version }}.tar.gz
-  sha256: 6a2e40dfa6b81a9a814ef2083d181b254f88324efff678368e5e61188a58fd3d
+  sha256: 52bdc3cd7039b0e3ca0fe6ce6aaab1c693b47d53d2aabb2e11e83dc1e0a355e0
 
 build:
   number: 0
